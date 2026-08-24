@@ -1,0 +1,30 @@
+:root{
+  --orange:#ff6b00;
+  --orange-light:#ff8a32;
+  --black:#0b0b0b;
+  --dark:#151515;
+  --cream:#f5f2ec;
+  --muted:#a7a7a7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--black);line-height:1.5}
+.hero{min-height:100vh;background:radial-gradient(circle at 80% 20%,#3d1c08 0,transparent 32%),linear-gradient(135deg,#090909,#181818);color:white;padding:0 7%;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:500px;height:500px;border:70px solid var(--orange);border-radius:50%;right:-240px;bottom:-250px;opacity:.85}
+.nav{height:92px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2;border-bottom:1px solid #2d2d2d}
+.logo{font-weight:900;letter-spacing:-1px;font-size:1.35rem;color:inherit;text-decoration:none}.logo span{color:var(--orange)}
+.nav-call{color:white;text-decoration:none;font-weight:800;border:1px solid #555;padding:11px 17px;border-radius:8px;font-size:.85rem}
+.hero-content{max-width:850px;padding:11vh 0 16vh;position:relative;z-index:1}
+.eyebrow,.section-label{color:var(--orange);font-size:.78rem;letter-spacing:2px;font-weight:900;margin-bottom:20px}
+h1{font-size:clamp(3rem,8vw,7.5rem);line-height:.93;letter-spacing:-4px}h1 span,h2 span{color:var(--orange)}
+.hero-text{font-size:1.12rem;max-width:650px;color:#d1d1d1;margin:28px 0 34px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-block;padding:15px 22px;border-radius:8px;text-decoration:none;font-weight:900;font-size:.86rem;letter-spacing:.5px}.btn-primary{background:var(--orange);color:white}.btn-outline{border:1px solid #555;color:white}
+.scroll-note{position:absolute;bottom:28px;color:#999;font-size:.72rem;letter-spacing:1px}
+.intro,.how-it-works,.request{padding:100px 7%}.intro{max-width:1000px}.intro h2,.how-it-works h2,.request h2{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1;letter-spacing:-2px;margin-bottom:25px}.intro p{font-size:1.2rem;max-width:700px;color:#555}
+.categories{padding:0 7% 100px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:white;padding:38px;border-radius:16px;min-height:220px;border:1px solid #e7e3dc}.card:hover{transform:translateY(-4px);transition:.2s}.icon{font-size:2rem;margin-bottom:20px}.card h3,.step h3{font-size:1.4rem;margin-bottom:10px}.card p,.step p{color:#666}.wide-card{grid-column:span 2;background:var(--black);color:white;display:flex;align-items:center;justify-content:space-between;gap:25px}.wide-card p{color:#bbb}
+.how-it-works{background:#101010;color:white}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:45px;margin-top:45px}.step span{display:block;color:var(--orange);font-size:2.5rem;font-weight:900;margin-bottom:18px}.step p{color:#aaa}
+.request{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:var(--orange);color:white}.request .section-label{color:#201000}.big-contact{background:#0b0b0b;color:white;padding:35px;border-radius:16px;text-decoration:none;display:flex;flex-direction:column;gap:8px}.big-contact small{color:var(--orange);font-weight:bold;letter-spacing:1px}.big-contact strong{font-size:clamp(1.8rem,4vw,3rem)}.big-contact span{color:#bbb}
+.restricted{padding:24px 7%;background:#e8e3db;color:#555;font-size:.82rem}.restricted strong{color:#222}
+footer{background:#080808;color:white;padding:55px 7%;display:flex;flex-direction:column;gap:12px}.small{color:#777;font-size:.8rem}
+.floating-whatsapp{position:fixed;right:22px;bottom:22px;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:var(--orange);color:white;text-decoration:none;font-size:1.6rem;box-shadow:0 8px 30px #0004;z-index:10}
+@media(max-width:700px){.hero{padding:0 6%}.nav{height:78px}.nav-call{padding:9px 12px}.hero-content{padding:13vh 0}.categories{grid-template-columns:1fr;padding:0 6% 70px}.wide-card{grid-column:auto;display:block}.wide-card .btn{margin-top:25px}.steps,.request{grid-template-columns:1fr}.intro,.how-it-works,.request{padding:75px 6%}.steps{gap:35px}.request{gap:30px}h1{letter-spacing:-2px}.hero:after{width:350px;height:350px}}
