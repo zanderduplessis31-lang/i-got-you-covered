@@ -1,1 +1,3 @@
-# i-got-you-covered
+i-got-you-covered
+style.css
+index.html
